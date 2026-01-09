@@ -1,0 +1,175 @@
+/*estilização geral*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: black;
+    height: 100vh;
+}
+
+.interface{
+    max-width: 1280px;
+    margin:0 auto;
+}
+
+.flex{
+    display: flex;
+}
+
+.contato button{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #8A2BE2;
+    border: 0;
+    border-radius:30px;
+    cursor: pointer;
+    transition: .2s;
+
+}
+ 
+button:hover{
+    box-shadow: 0px 0px 8px #c32be2;
+    transform: scale(1.05);
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* estilização cabeçalho*/
+ 
+header{
+    padding: 40px 4%;
+}
+
+header>.interface{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+
+header a{
+   color: #5c5c5c;
+    text-decoration: none;
+}
+
+header a:hover{
+ color: white;
+ transform: scale(2);
+ display: inline-block;
+}
+
+header nav ul{
+ list-style-type:none;
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+/* estilização topo site */
+
+section.topo-site{
+    padding: 40px 4%;
+}
+
+section.topo-site.flex{
+   align-items: center;
+   justify-content: center;
+   gap: 90px;
+}
+
+.topo-site h1{
+    color: #fff;
+    font-size: 42px;
+    line-height: 40px;
+}
+
+.topo-site .txt-topo-site h1 span{
+    color: #c32be2;
+}
+
+.topo-site .txt-topo-site p{
+    color: #fff;
+    margin: 40px 0;
+}
+
+.topo-site .img-topo-site img{
+    position: relative;
+    animation: flutuante 2s ease-in-out infinite alternate;
+}
+
+@keyframes flutuante{
+    0%{
+        top: 0;
+    }
+    100%{
+        top: 30px;
+    }
+}
+
+/* estilo sobre */
+
+section.sobre{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #ffffff3e ;
+}
+
+section.sobre .flex{
+    align-items: center;
+    gap: 60px;
+}
+
+.sobre .txt-sobre{
+    color: #fff;
+}
+
+.sobre .txt-sobre h2{
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+ 
+.sobre .txt-sobre h2 span{
+  color: #c32be2 ;
+  display: block;
+}
+
+.sobre .txt-sobre p{
+    margin: 20px 0;
+    text-align: justify;
+}
+
+.sobre .txt-sobre .btn-social button{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+     border: none;
+    background-color: #c32be2;
+    font-size: 22px;
+    cursor: pointer;
+   transition: .2s;
+}
+/* estilizaçao projetos */
+
+section.projetos{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #ffffff3e ;
+}
+.projetos h2{
+    color: #fff;
+    align-items: center;
+    font-size: 39px;
+    text-align: center;
+}
+
+.projetos h2 span{
+    color: #c32be2;
+}
